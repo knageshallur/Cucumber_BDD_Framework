@@ -13,3 +13,5 @@ import org.junit.runner.RunWith;
 )
 public class TestRunner {
 }
+
+//terminal run : mvn test -Dcucumber.features=src/test/java/feature -Dcucumber.glue=steps
